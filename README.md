@@ -174,7 +174,7 @@ A forecasting and risk prediction application combining a web interface with Pyt
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="mailto:sanappprasad123@gmail.com">
+<a href="mailto:sanapprasad123@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
